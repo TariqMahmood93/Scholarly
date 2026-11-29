@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T09:33:42+01:00",
+  "updatedAt": "2026-11-29T09:34:34+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -3058,6 +3058,69 @@
       "source": "EURAXESS",
       "matchScore": 6,
       "why": "Career-development (fixed-term) assistant professorship in NLP aimed at building research independence; good step after postdoc for an LLM/NLP profile."
+    },
+    {
+      "id": "cispa-tt-faculty-trustworthy-ai-2026-2027",
+      "foundOn": "2026-11-29",
+      "title": "Tenure-Track Faculty in Trustworthy AI (f/m/d) 2026/2027",
+      "type": "Lecturer / Assistant Professor",
+      "institution": "CISPA Helmholtz Center for Information Security",
+      "group": "",
+      "pi": "",
+      "country": "Germany",
+      "city": "Saarbrücken",
+      "callUrl": "https://career.cispa.de/jobs/tenure-track-faculty-in-trustworthy-ai-f-m-d-2026-2027-148",
+      "reference": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:59",
+      "deadlineTz": "AoE",
+      "startDate": "",
+      "duration": "5-year tenure track",
+      "salary": "",
+      "method": "portal",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "Apply via the CISPA career portal: cover letter, CV, research statement (≤5 pages), 3–5 references (≥1 not a close collaborator); teaching/diversity statement optional.",
+      "documents": [
+        "Cover letter",
+        "CV",
+        "Research statement (max 5 pages)",
+        "3–5 references"
+      ],
+      "keywords": "trustworthy AI, LLMs and generative models, security/privacy/safety of AI, interpretability",
+      "source": "CISPA careers",
+      "matchScore": 5,
+      "why": "Tenure-track group-leader post explicitly covering LLMs, interpretability and AI safety; ambitious but matches trustworthy-AI focus; funds 3 researchers, light English teaching."
+    },
+    {
+      "id": "tum-heilbronn-postdoc-lecturer-ml-nlp-fraser-2026",
+      "foundOn": "2026-11-29",
+      "title": "Postdoctoral Lecturer/Researcher in Machine Learning – NLP Research Group (multilingual LLMs, MT)",
+      "type": "Postdoc",
+      "institution": "Technical University of Munich (TUM Campus Heilbronn)",
+      "group": "NLP Research Group (Data Analytics & Statistics)",
+      "pi": "Prof. Alexander Fraser",
+      "country": "Germany",
+      "city": "Heilbronn",
+      "callUrl": "https://alexfraser.github.io/jobs/ad_postdoc_math_ml_20261016.txt",
+      "reference": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "deadlineTz": "",
+      "startDate": "",
+      "duration": "",
+      "salary": "",
+      "method": "portal",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "Follow the application instructions in the advert (callUrl); deadline not stated in search results.",
+      "documents": [],
+      "keywords": "multilingual language models, machine translation, LLM interpretability/probing, teaching probability and ML",
+      "source": "Corpora-List",
+      "matchScore": 5,
+      "why": "Independent research on multilingual LLMs (probing/interpretability) plus English-language teaching; German not required."
     }
   ]
 }
