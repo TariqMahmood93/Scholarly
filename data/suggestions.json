@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:34:34+01:00",
+  "updatedAt": "2026-11-30T09:33:37+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -944,39 +944,6 @@
       "why": "Independent tenure-track AI/ML group-leader post; methods focus is open but applied to medicine, competitive for early career."
     },
     {
-      "id": "imperial-doc-ra-unverbalized-dangerous-capabilities-frontier-models-2026",
-      "foundOn": "2026-10-31",
-      "title": "Research Associate in Detecting Unverbalized Dangerous Capabilities in Frontier Models",
-      "type": "Postdoc",
-      "institution": "Imperial College London – Department of Computing",
-      "group": "Safety & Alignment lab",
-      "pi": "Dr Oana-Maria Camburu",
-      "country": "United Kingdom",
-      "city": "London",
-      "callUrl": "https://www.jobs.ac.uk/job/DTJ752/",
-      "reference": "",
-      "deadline": "2026-11-22",
-      "deadlineTime": "",
-      "deadlineTz": "",
-      "startDate": "",
-      "duration": "",
-      "salary": "£50,733–£59,484 / year",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Postdoctoral RA on a grant about dangerous capabilities that frontier models do not verbalize in their chain-of-thought: design algorithms to detect and defend against them, publish at top venues. Open the jobs.ac.uk ad (DTJ752) and apply through the Imperial portal linked there; confirm the closing date on the ad.",
-      "documents": [
-        "CV",
-        "Cover letter",
-        "Publication list"
-      ],
-      "keywords": "LLM safety, alignment, chain-of-thought, interpretability, frontier models",
-      "source": "jobs.ac.uk",
-      "matchScore": 8,
-      "why": "LLM-focused postdoc in a strong NLP/safety lab; core language-model research with evaluation work."
-    },
-    {
       "id": "cam-oncology-pdra-agentic-ai-cancer-care-rd51541",
       "foundOn": "2026-10-31",
       "title": "Postdoctoral Research Associate in Agentic AI for Cancer Care (Fixed Term)",
@@ -1671,38 +1638,6 @@
       "source": "Alan Turing Institute",
       "matchScore": 7,
       "why": "Evaluation and assurance of AI systems (incl. LLMs) at the UK national AI institute; permanent post."
-    },
-    {
-      "id": "birmingham-pdrf-language-machines-ahrc-2026",
-      "foundOn": "2026-11-07",
-      "title": "2 x Postdoctoral Research Fellows, Language Machines Project (AHRC)",
-      "type": "Postdoc",
-      "institution": "University of Birmingham",
-      "group": "",
-      "pi": "Dr Rebecca Roach",
-      "country": "United Kingdom",
-      "city": "Birmingham",
-      "callUrl": "https://www.jobs.ac.uk/categories/postdoctoral-research-fellow-jobs/1",
-      "reference": "",
-      "deadline": "2026-11-22",
-      "deadlineTime": "",
-      "deadlineTz": "Europe/London",
-      "startDate": "",
-      "duration": "",
-      "salary": "£36,636–£46,049 (Grade 7)",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Two fixed-term Grade 7 posts on the 3-year AHRC project \"Language Machines: the Arts & Humanities' Contributions to Artificial Intelligence Innovation\". Find the ad on jobs.ac.uk (placed 3 Nov) or the Birmingham careers site and apply there; confirm the exact closing date.",
-      "documents": [
-        "CV",
-        "Supporting statement"
-      ],
-      "keywords": "language machines, LLMs, humanities and AI, language technology",
-      "source": "jobs.ac.uk",
-      "matchScore": 4,
-      "why": "LLM-related project with a humanities angle; weaker technical fit, included for completeness."
     },
     {
       "id": "bocconi-assistant-professor-computing-sciences-sept2027-478634",
