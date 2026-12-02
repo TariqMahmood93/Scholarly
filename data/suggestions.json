@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:33:28+01:00",
+  "updatedAt": "2026-12-02T09:34:17+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -1012,39 +1012,6 @@
       "why": "Open-topic CS postdoc fellowship across European institutes (incl. CNR in Italy and Inria); good route for data-management and LLM research."
     },
     {
-      "id": "helsinki-postdoc-language-technology-know-ai-dalai-fin-2026",
-      "foundOn": "2026-11-02",
-      "title": "Postdoctoral Researchers, Language Technology (Know-AI / DALAI-FIN)",
-      "type": "Postdoc",
-      "institution": "University of Helsinki – Department of Digital Humanities",
-      "group": "",
-      "pi": "",
-      "country": "Finland",
-      "city": "Helsinki",
-      "callUrl": "https://www.timeshighereducation.com/unijobs/listing/417007/postdoctoral-researchers-language-technology",
-      "reference": "",
-      "deadline": "2026-11-24",
-      "deadlineTime": "",
-      "deadlineTz": "",
-      "startDate": "",
-      "duration": "2 years (extension possible)",
-      "salary": "~3,700–4,400 € / month",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Know-AI: what language models know and when, explainable and trustworthy LLMs for detecting threats such as disinformation; evaluation of how LLMs detect risk scenarios. DALAI-FIN/Revita: language learning support. Prior peer-reviewed publications required. Apply via the University of Helsinki recruitment system linked from the ad.",
-      "documents": [
-        "CV",
-        "Cover letter",
-        "Publication list"
-      ],
-      "keywords": "LLM explainability, trustworthy AI, evaluation, language technology",
-      "source": "Times Higher Education Unijobs",
-      "matchScore": 7,
-      "why": "LLM explainability and evaluation postdoc in a leading language-technology group."
-    },
-    {
       "id": "unilu-snt-sedan-postdoc-ai-digital-forensics-uol08488",
       "foundOn": "2026-11-02",
       "title": "Postdoctoral Researcher in AI for Digital Forensics",
@@ -1739,35 +1706,6 @@
       "source": "AcademicPositions",
       "matchScore": 5,
       "why": "LLM/agentic postdoc in Italy with a long deadline; software-engineering angle rather than data management."
-    },
-    {
-      "id": "mur-incarichidiricerca-319924",
-      "foundOn": "2026-11-10",
-      "title": "Incarico di ricerca IR-2026-110: RAG models for the horizontal services of the Italian AI Factory (IT4LIA)",
-      "type": "Researcher / Research Scientist",
-      "institution": "Università di Modena e Reggio Emilia",
-      "group": "",
-      "pi": "",
-      "country": "Italy",
-      "city": "Modena",
-      "callUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/319924",
-      "reference": "IR-2026-110",
-      "deadline": "2026-11-24",
-      "deadlineTime": "13:00",
-      "deadlineTz": "Europe/Rome",
-      "startDate": "",
-      "duration": "",
-      "salary": "",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "https://titulus-unimore.cineca.it/albo/",
-      "emailSubject": "",
-      "procedure": "",
-      "documents": [],
-      "keywords": "retrieval-augmented generation, LLMs, IT4LIA AI Factory, IINF-05/A",
-      "source": "Bandi MUR",
-      "matchScore": 7,
-      "why": "Research contract on RAG models within the IT4LIA AI Factory (WP4 horizontal services); directly LLM/retrieval focused."
     },
     {
       "id": "mur-jobs-153866",
@@ -2991,6 +2929,35 @@
       "source": "Bandi MUR",
       "matchScore": 4,
       "why": "LLM-agent (MCP) system querying a factory digital twin; agentic-AI engineering in an industrial domain."
+    },
+    {
+      "id": "mur-incarichidiricerca-321220",
+      "foundOn": "2026-12-02",
+      "title": "IdR81/26 – Business-process reengineering, data architecture, data integration and AI solutions for AMIA Verona (municipal waste management)",
+      "type": "Researcher / Research Scientist",
+      "institution": "Università degli Studi di Verona",
+      "group": "",
+      "pi": "",
+      "country": "Italy",
+      "city": "Verona",
+      "callUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/321220",
+      "reference": "IdR81/26",
+      "deadline": "2026-12-21",
+      "deadlineTime": "13:00",
+      "deadlineTz": "Europe/Rome",
+      "startDate": "",
+      "duration": "12 months",
+      "salary": "€22,565/year",
+      "method": "portal",
+      "applyEmail": "",
+      "applyUrl": "https://www.univr.it/it/concorsi/contratti-e-assegni-di-ricerca/incarichi-di-ricerca/0/16902",
+      "emailSubject": "",
+      "procedure": "Apply via the UniVR call page (applyUrl); SSD IINF-05/A.",
+      "documents": [],
+      "keywords": "data integration, data architecture, heterogeneous georeferenced data, AI agents, data analytics, human–AI interaction",
+      "source": "Bandi MUR",
+      "matchScore": 4,
+      "why": "Integrates heterogeneous georeferenced operational data into a unified data architecture and builds AI agents on top, which fits the data-integration and data-quality profile. Short contract at a modest salary."
     }
   ]
 }
