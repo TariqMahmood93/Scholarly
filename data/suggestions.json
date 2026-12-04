@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:33:07+01:00",
+  "updatedAt": "2026-12-04T09:32:38+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -128,38 +128,6 @@
       "source": "ETH Zurich jobs",
       "matchScore": 3,
       "why": "Trustworthy ML with LLM evaluation fits your trustworthy-AI and LLM work, but the group is theory-oriented, so you would need to emphasise any formal/mathematical results."
-    },
-    {
-      "id": "juan-de-la-cierva-2026",
-      "foundOn": "2026-10-09",
-      "title": "Juan de la Cierva 2026 postdoctoral contracts (Spain)",
-      "type": "Research Fellow",
-      "institution": "Agencia Estatal de Investigación (AEI) – at a Spanish R&D centre",
-      "group": "",
-      "pi": "",
-      "country": "Spain",
-      "city": "",
-      "callUrl": "https://www.ciencia.gob.es/Convocatorias/2026/JDC2026.html",
-      "reference": "",
-      "deadline": "2026-11-26",
-      "deadlineTime": "14:00",
-      "deadlineTz": "Europe/Madrid",
-      "startDate": "",
-      "duration": "3 years",
-      "salary": "€35,700 per year (salary + employer social security), plus €15,000 for research costs",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "https://www.aei.gob.es/en/announcements/announcements-finder/ayudas-contratos-juan-cierva-2026",
-      "emailSubject": "",
-      "procedure": "Up to 500 three-year contracts. The researcher fills in the online participant form from 12 to 26 Nov 2026 (14:00 Spanish peninsular time); the host R&D centre then submits the application by 3 Dec 2026 (14:00). General track: PhD obtained between 1 Jan 2024 and 31 Dec 2026. You need a Spanish host centre that agrees to include you, so contact a group well before 12 Nov.",
-      "documents": [
-        "CV",
-        "Research statement / proposal"
-      ],
-      "keywords": "postdoctoral contract, Spain, any discipline",
-      "source": "AEI / Ministerio de Ciencia",
-      "matchScore": 4,
-      "why": "Your 2024 PhD fits the general-track window; a 3-year funded postdoc in a Spanish AI/data group (e.g. BSC, UPF, UC3M, IIIA-CSIC) is a strong option."
     },
     {
       "id": "ijs-sensorlab-postdoc-multiagent-llm-edge-cloud",
@@ -1113,39 +1081,6 @@
       "source": "AcademicTransfer",
       "matchScore": 6,
       "why": "Core heterogeneous data integration work combined with AI, matching your data-management background."
-    },
-    {
-      "id": "unipr-rtt-info01a-informatica-153250",
-      "foundOn": "2026-11-04",
-      "title": "Ricercatore tenure-track (RTT, art. 24 c.3) – GSD 01/INFO-01 Informatica, SSD INFO-01/A",
-      "type": "Lecturer / Assistant Professor",
-      "institution": "Università di Parma",
-      "group": "",
-      "pi": "",
-      "country": "Italy",
-      "city": "Parma",
-      "callUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/153250",
-      "reference": "",
-      "deadline": "2026-11-26",
-      "deadlineTime": "23:59",
-      "deadlineTz": "Europe/Rome",
-      "startDate": "",
-      "duration": "",
-      "salary": "",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "https://www.unipr.it",
-      "emailSubject": "",
-      "procedure": "Public selection for 1 tenure-track researcher (RTT) under art. 24 c.3 L. 240/2010 in INFO-01/A Informatica. Read the bando linked from the MUR page and apply as it instructs (usually via PICA).",
-      "documents": [
-        "CV",
-        "Publication list",
-        "Documents listed in the bando"
-      ],
-      "keywords": "INFO-01/A, informatica, tenure track, RTT",
-      "source": "Bandi MUR",
-      "matchScore": 6,
-      "why": "Tenure-track entry post in computer science in Italy, your preferred country; check the bando for the scientific profile."
     },
     {
       "id": "bocconi-assistant-professor-computing-sciences-info01a-153686",
@@ -2929,6 +2864,35 @@
       "source": "Varbi / Umeå University",
       "matchScore": 4,
       "why": "Trustworthy-AI postdoc on detecting welfare fraud, with causal reasoning, fairness and explainability. It builds on anomaly detection and trustworthy AI, both core topics in the profile."
+    },
+    {
+      "id": "jac-DTV220",
+      "foundOn": "2026-12-04",
+      "title": "Lecturer in Natural Language Processing",
+      "type": "Lecturer / Assistant Professor",
+      "institution": "The University of Edinburgh – School of Informatics",
+      "group": "",
+      "pi": "",
+      "country": "United Kingdom",
+      "city": "Edinburgh",
+      "callUrl": "https://www.jobs.ac.uk/job/DTV220/lecturer-in-natural-language-processing",
+      "reference": "",
+      "deadline": "2027-01-12",
+      "deadlineTime": "",
+      "deadlineTz": "Europe/London",
+      "startDate": "",
+      "duration": "",
+      "salary": "£51,258–£62,994 per annum (Grade 8)",
+      "method": "portal",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "Apply via the University of Edinburgh vacancy linked from the jobs.ac.uk listing.",
+      "documents": [],
+      "keywords": "natural language processing, lecturer, faculty, LLMs",
+      "source": "jobs.ac.uk",
+      "matchScore": 4,
+      "why": "Entry-level permanent NLP faculty post in one of Europe's strongest NLP groups (Edinburgh NLP). It fits the profile's LLM and NLP focus, and Lecturer is a junior grade that does not need a long track record."
     }
   ]
 }
