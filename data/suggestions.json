@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:33:06+01:00",
+  "updatedAt": "2026-12-06T09:33:13+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -993,25 +993,25 @@
       "pi": "",
       "country": "Netherlands",
       "city": "Wageningen",
-      "callUrl": "https://www.academictransfer.com/en/jobs/?set_language=nl%2F",
+      "callUrl": "https://www.wur.nl/en/vacancy/postdoc-ai-enabled-decision-support-and-data-integration",
       "reference": "",
-      "deadline": "2026-12-01",
+      "deadline": "2027-01-04",
       "deadlineTime": "",
       "deadlineTz": "",
-      "startDate": "",
-      "duration": "",
-      "salary": "",
+      "startDate": "around 1 March 2027",
+      "duration": "3 years",
+      "salary": "€3,706–€5,760 per month",
       "method": "portal",
       "applyEmail": "",
       "applyUrl": "",
       "emailSubject": "",
-      "procedure": "Develop methods and architectures that integrate heterogeneous data and predictive models into adaptive decision-support systems for sustainable crop protection. Find the vacancy on AcademicTransfer or the WUR vacancy page and apply there; eligibility and contract details are not yet confirmed.",
+      "procedure": "Three-year postdoc (Horizon Europe STRONG-BIO, Information Technology Group) on integrating heterogeneous data and predictive models into decision-support systems for sustainable crop protection. The WUR page says 'apply before 5-1-2027' (also 'up to and including 4 January'), while AcademicTransfer showed 1 Dec 2026. Check the WUR page and apply there.",
       "documents": [
         "CV",
         "Cover letter"
       ],
       "keywords": "data integration, heterogeneous data, decision support, AI",
-      "source": "AcademicTransfer",
+      "source": "Wageningen University & Research",
       "matchScore": 6,
       "why": "Core heterogeneous data integration work combined with AI, matching your data-management background."
     },
@@ -2785,6 +2785,41 @@
       "source": "AcademicTransfer",
       "matchScore": 3,
       "why": "Builds trustworthy, reusable generative-AI services and foundation models for ecological and agricultural research, a trustworthy-AI and LLM engineering role in an applied domain. The deadline is very close."
+    },
+    {
+      "id": "ethz-basel-postdoc-ai-agents-biomedical-JwKdycwz5XcKFgUw9f",
+      "foundOn": "2026-12-06",
+      "title": "Postdoctoral position: AI Agents for Biomedical Research Orchestration and Discovery",
+      "type": "Postdoc",
+      "institution": "ETH Zurich – D-BSSE (Basel)",
+      "group": "",
+      "pi": "Michael Moor; Andreas Moor",
+      "country": "Switzerland",
+      "city": "Basel",
+      "callUrl": "https://jobs.ethz.ch/job/view/JOPG_ethz_JwKdycwz5XcKFgUw9f",
+      "reference": "",
+      "deadline": "2027-01-15",
+      "deadlineTime": "",
+      "deadlineTz": "Europe/Zurich",
+      "startDate": "",
+      "duration": "Fixed-term, 100%",
+      "salary": "",
+      "method": "portal",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "Apply via the ETH job portal. Applications are reviewed on a rolling basis until the post is filled; email the PIs with questions only, not applications.",
+      "documents": [
+        "Motivation letter",
+        "CV with publication list",
+        "At least two references",
+        "One-page research statement",
+        "Copy of doctoral certificate"
+      ],
+      "keywords": "LLM agents, information retrieval, knowledge organisation, privacy-sensitive data, biomedical workflows",
+      "source": "ETH Zurich jobs",
+      "matchScore": 4,
+      "why": "Builds LLM-based agents that organise, access and reason over complex, privacy-sensitive scientific data and workflows. It is a strong fit for LLMs over structured and heterogeneous data, and asks for LLM, agent or IR publications."
     }
   ]
 }
