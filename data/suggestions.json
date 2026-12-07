@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:33:13+01:00",
+  "updatedAt": "2026-12-07T09:33:04+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -817,38 +817,6 @@
       "why": "Independent tenure-track AI/ML group-leader post; methods focus is open but applied to medicine, competitive for early career."
     },
     {
-      "id": "cam-oncology-pdra-agentic-ai-cancer-care-rd51541",
-      "foundOn": "2026-10-31",
-      "title": "Postdoctoral Research Associate in Agentic AI for Cancer Care (Fixed Term)",
-      "type": "Postdoc",
-      "institution": "University of Cambridge – Department of Oncology",
-      "group": "",
-      "pi": "",
-      "country": "United Kingdom",
-      "city": "Cambridge",
-      "callUrl": "https://www.jobs.cam.ac.uk/job/?category=2",
-      "reference": "RD51541",
-      "deadline": "2026-11-29",
-      "deadlineTime": "",
-      "deadlineTz": "",
-      "startDate": "",
-      "duration": "",
-      "salary": "£35,302–£46,970 / year",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Find reference RD51541 in the Cambridge research vacancies list and apply online through the University of Cambridge job portal.",
-      "documents": [
-        "CV",
-        "Cover letter"
-      ],
-      "keywords": "agentic AI, LLM agents, clinical AI, oncology",
-      "source": "jobs.ac.uk / Cambridge jobs",
-      "matchScore": 7,
-      "why": "LLM-agent postdoc applied to cancer care data; agentic systems over clinical information."
-    },
-    {
       "id": "leverhulme-early-career-fellowships-2027",
       "foundOn": "2026-10-31",
       "title": "Leverhulme Early Career Fellowships 2027",
@@ -1116,39 +1084,6 @@
       "why": "LLM + knowledge-graph retrieval over structured data, close to your data/LLM profile; Italy."
     },
     {
-      "id": "sheffield-lecturer-ai-software-engineering-dtn310",
-      "foundOn": "2026-11-05",
-      "title": "Lecturer in Artificial Intelligence and Software Engineering",
-      "type": "Lecturer / Assistant Professor",
-      "institution": "University of Sheffield – School of Computer Science",
-      "group": "",
-      "pi": "",
-      "country": "United Kingdom",
-      "city": "Sheffield",
-      "callUrl": "https://www.jobs.ac.uk/job/DTN310/lecturer-in-artificial-intelligence-and-software-engineering",
-      "reference": "",
-      "deadline": "2026-11-29",
-      "deadlineTime": "",
-      "deadlineTz": "Europe/London",
-      "startDate": "",
-      "duration": "",
-      "salary": "£49,798–£59,390",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Permanent lectureship in AI and software engineering. Apply via the University of Sheffield portal linked from the jobs.ac.uk ad.",
-      "documents": [
-        "CV",
-        "Cover letter",
-        "Research and teaching statements"
-      ],
-      "keywords": "AI, software engineering, LLMs for code, lecturer",
-      "source": "jobs.ac.uk",
-      "matchScore": 5,
-      "why": "Entry-level permanent faculty post in AI in a strong CS school; check fit with the SE angle."
-    },
-    {
       "id": "unibas-phd-postdoc-llm-training-lucchi-bogunovic-2026",
       "foundOn": "2026-11-05",
       "title": "PhD or Postdoctoral Position in LLM Training (Prof. A. Lucchi and I. Bogunovic)",
@@ -1314,38 +1249,6 @@
       "source": "AcademicTransfer",
       "matchScore": 5,
       "why": "Applied LLM/content-analysis postdoc; social-science framing, weaker fit."
-    },
-    {
-      "id": "turing-senior-ra-ai-evaluation-assurance-2026",
-      "foundOn": "2026-11-07",
-      "title": "Senior / Research Associate, AI Evaluation and Assurance",
-      "type": "Researcher / Research Scientist",
-      "institution": "The Alan Turing Institute – Fundamental Research",
-      "group": "",
-      "pi": "",
-      "country": "United Kingdom",
-      "city": "London",
-      "callUrl": "https://portal.careers.turing.ac.uk/",
-      "reference": "",
-      "deadline": "2026-11-29",
-      "deadlineTime": "",
-      "deadlineTz": "Europe/London",
-      "startDate": "",
-      "duration": "",
-      "salary": "£46,415–£52,494 (RA) / £57,000–£59,000 (Senior RA)",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Permanent RA/Senior RA role on AI evaluation and assurance (advertised 2–29 Nov 2026). Find \"Senior / Research Associate, AI Evaluation and Assurance\" on the Turing careers portal and apply there; read the full advert for duties and requirements.",
-      "documents": [
-        "CV",
-        "Cover letter"
-      ],
-      "keywords": "AI evaluation, assurance, LLM benchmarking, trustworthy AI",
-      "source": "Alan Turing Institute",
-      "matchScore": 7,
-      "why": "Evaluation and assurance of AI systems (incl. LLMs) at the UK national AI institute; permanent post."
     },
     {
       "id": "bocconi-assistant-professor-computing-sciences-sept2027-478634",
@@ -2820,6 +2723,35 @@
       "source": "ETH Zurich jobs",
       "matchScore": 4,
       "why": "Builds LLM-based agents that organise, access and reason over complex, privacy-sensitive scientific data and workflows. It is a strong fit for LLMs over structured and heterogeneous data, and asks for LLM, agent or IR publications."
+    },
+    {
+      "id": "fzj-physics-llm-postdoc-metadata-extraction-2026",
+      "foundOn": "2026-12-07",
+      "title": "PostDoc (m/f/d): Large Language Models for Metadata Extraction and Scientific Data Infrastructures (Physics-LLM)",
+      "type": "Postdoc",
+      "institution": "Forschungszentrum Jülich – Physics-LLM consortium (FRM II / MLZ)",
+      "group": "",
+      "pi": "Hans-Georg Steinrück (IHE-1)",
+      "country": "Germany",
+      "city": "Jülich / Garching",
+      "callUrl": "https://www.applykite.com/positions/postdoc-in-large-language-models-for-metadata-extraction-and-scientific-data-infrastructures-kb1nwngq15",
+      "reference": "",
+      "deadline": "",
+      "deadlineTime": "",
+      "deadlineTz": "",
+      "startDate": "",
+      "duration": "",
+      "salary": "",
+      "method": "portal",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "Listed on ApplyKite with no deadline, salary or eligibility details. Find the official posting on the Forschungszentrum Jülich recruiting portal (recruiting.fz-juelich.de) and apply there. The project is BMFTR-funded ErUM-Data Physics-LLM (Nov 2025 – Oct 2028).",
+      "documents": [],
+      "keywords": "LLM information extraction, metadata extraction, research data management, FAIR data infrastructure, scientific data",
+      "source": "ApplyKite",
+      "matchScore": 4,
+      "why": "LLM-driven information and metadata extraction for scientific research-data infrastructure. It is a close match for applying LLMs to structured data and data quality, and is funded until Oct 2028. No deadline was found, so check the posting is still open."
     }
   ]
 }
