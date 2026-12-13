@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:34:05+01:00",
+  "updatedAt": "2026-12-13T09:34:02+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -2587,6 +2587,35 @@
       "source": "jobs.ac.uk",
       "matchScore": 3,
       "why": "NLP/AI research associate post that, according to the Ulster listing, involves trustworthy AI models and moving research into BT systems. It fits the NLP profile, but the salary grade is modest."
+    },
+    {
+      "id": "uu-992854-secure-resilient-ml-postdoc",
+      "foundOn": "2026-12-13",
+      "title": "Postdoctoral position in Secure and Resilient Machine Learning and Optimization",
+      "type": "Postdoc",
+      "institution": "Uppsala University",
+      "group": "Department of Information Technology",
+      "pi": "",
+      "country": "Sweden",
+      "city": "Uppsala",
+      "callUrl": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=992854",
+      "reference": "UFV-PA 2026/3639",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "deadlineTz": "",
+      "startDate": "2027-02-01",
+      "duration": "2 years (full-time, temporary)",
+      "salary": "",
+      "method": "online",
+      "applyEmail": "",
+      "applyUrl": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=992854",
+      "emailSubject": "",
+      "procedure": "Apply via the Uppsala University recruitment system linked from the vacancy page.",
+      "documents": [],
+      "keywords": "secure ML, Byzantine-resilient federated learning, adversarial robustness, privacy, distributed optimization, trustworthy AI",
+      "source": "Uppsala University vacancies (retry of earlier lead)",
+      "matchScore": 3,
+      "why": "Trustworthy/robust ML postdoc (90% research). Adjacent to the trustworthy-AI side of the profile; heavier on optimization/control than LLMs or data quality. Priority to PhDs within 3 years of deadline. Closes 17 Dec - act fast."
     }
   ]
 }
