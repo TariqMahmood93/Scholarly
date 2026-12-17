@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:33:12+01:00",
+  "updatedAt": "2026-12-17T09:33:26+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -1242,35 +1242,6 @@
       "source": "Bandi MUR",
       "matchScore": 5,
       "why": "Computational analysis of disinformation using platform and open-source data (Italian Digital Media Observatory); data/NLP-adjacent, statistics sector."
-    },
-    {
-      "id": "eux-480228",
-      "foundOn": "2026-11-15",
-      "title": "Research contract: AI-Driven Open Data Innovation for SMEs – data valorisation and technology transfer through AI",
-      "type": "Researcher / Research Scientist",
-      "institution": "Università di Camerino",
-      "group": "Scuola di Scienze e Tecnologie (tutor Prof. Andrea Polini)",
-      "pi": "",
-      "country": "Italy",
-      "city": "Camerino",
-      "callUrl": "https://euraxess.ec.europa.eu/jobs/480228",
-      "reference": "prot. 89919 (6 Nov 2026)",
-      "deadline": "2026-12-09",
-      "deadlineTime": "13:00",
-      "deadlineTz": "Europe/Rome",
-      "startDate": "",
-      "duration": "2 years",
-      "salary": "",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "",
-      "documents": [],
-      "keywords": "open data, generative AI, SMEs, data valorisation, INFO-01/A",
-      "source": "EURAXESS",
-      "matchScore": 5,
-      "why": "Two-year research contract (art. 22) on AI and GenAI solutions for open-data use by SMEs, building on the ODECO project; data-centric AI fit."
     },
     {
       "id": "the-416925-aalto-cloud-network-mllm",
@@ -2563,6 +2534,35 @@
       "source": "Bandi MUR (GitHub collector)",
       "matchScore": 3,
       "why": "36-month post-doc on ML-based anomaly detection over HPC telemetry (federated/transfer learning). Anomaly detection is a profile topic; the domain is HPC systems rather than LLMs or data quality. Closes 29 Dec at 12:00."
+    },
+    {
+      "id": "mur-jobs-154883",
+      "foundOn": "2026-12-17",
+      "title": "Ricercatore a tempo determinato – SSD IINF-05/A Sistemi di Elaborazione delle Informazioni (Machine Learning systems)",
+      "type": "Researcher (fixed-term, RTD/RTT)",
+      "institution": "Università di Cassino e del Lazio Meridionale",
+      "group": "",
+      "pi": "",
+      "country": "Italy",
+      "city": "Cassino",
+      "callUrl": "https://bandi.mur.gov.it/jobs.php/public/job/id_job/154883",
+      "reference": "",
+      "deadline": "2027-01-14",
+      "deadlineTime": "23:59",
+      "deadlineTz": "Europe/Rome",
+      "startDate": "",
+      "duration": "",
+      "salary": "",
+      "method": "online",
+      "applyEmail": "",
+      "applyUrl": "http://www.unicas.it",
+      "emailSubject": "",
+      "procedure": "Apply as specified in the official bando on the Università di Cassino website (linked from the MUR listing).",
+      "documents": [],
+      "keywords": "machine learning systems, information processing systems, IINF-05/A, researcher position",
+      "source": "Bandi MUR (GitHub collector)",
+      "matchScore": 3,
+      "why": "Fixed-term researcher post in IINF-05/A with research focused on machine-learning systems: fits the ML/data profile at an early-career academic level. Teaching is in bachelor's/master's courses, likely partly in Italian: check the bando's language requirements."
     }
   ]
 }
