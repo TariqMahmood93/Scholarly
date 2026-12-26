@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:34:41+01:00",
+  "updatedAt": "2026-12-26T09:33:41+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -1180,35 +1180,6 @@
       "why": "12-month postdoc on by-design correct agent-based AI; relevant to LLM-agent reliability but leans towards formal methods."
     },
     {
-      "id": "eux-481797",
-      "foundOn": "2026-11-23",
-      "title": "Postdoc Position in Recursive Self-Improvement (Prof. I. Bogunovic)",
-      "type": "Postdoc",
-      "institution": "University of Basel",
-      "group": "Rhine AI, Department of Mathematics and Computer Science",
-      "pi": "Prof. Ilija Bogunovic",
-      "country": "Switzerland",
-      "city": "Basel",
-      "callUrl": "https://euraxess.ec.europa.eu/jobs/481797",
-      "reference": "",
-      "deadline": "2026-12-18",
-      "deadlineTime": "22:59",
-      "deadlineTz": "Europe/Brussels",
-      "startDate": "",
-      "duration": "",
-      "salary": "",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "",
-      "emailSubject": "",
-      "procedure": "Apply via the University of Basel vacancy linked from the EURAXESS posting.",
-      "documents": [],
-      "keywords": "recursive self-improvement, open-ended learning, self-generated data and tasks, LLM training",
-      "source": "EURAXESS",
-      "matchScore": 6,
-      "why": "Frontier LLM research on AI systems that generate and curate their own training data and tasks; strong data-centric angle."
-    },
-    {
       "id": "mur-incarichidiricerca-320622",
       "foundOn": "2026-11-23",
       "title": "AI solutions for managing and querying occupational health and safety documentation (RAG, LLMs, knowledge graphs)",
@@ -2354,6 +2325,35 @@
       "source": "ELLIS jobs board",
       "matchScore": 3,
       "why": "GNNs and learning from heterogeneous EHR data with missing observations; close to the missing-data and representation-learning profile. Short deadline."
+    },
+    {
+      "id": "ellis-tampere-multimodal-fm-agentic-postdocs-2026-12-31",
+      "foundOn": "2026-12-26",
+      "title": "Multiple PhD and Postdoc Positions in Multimodal Learning, Foundation Models and Agentic Systems",
+      "type": "Postdoc",
+      "institution": "ELLIS Institute Finland / Tampere University",
+      "group": "Multimodal Intelligence Lab",
+      "pi": "Hao Dong",
+      "country": "Finland",
+      "city": "Tampere",
+      "callUrl": "https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found",
+      "reference": "",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "deadlineTz": "",
+      "startDate": "",
+      "duration": "",
+      "salary": "",
+      "method": "",
+      "applyEmail": "",
+      "applyUrl": "https://donghao51.github.io/open-positions/",
+      "emailSubject": "",
+      "procedure": "PhD and postdoc openings in the Multimodal Intelligence Lab on multimodal learning, generative AI and vision-language models, with a focus on how foundation models and agentic systems adapt and generalise to new environments. The ELLIS posting sends applicants to the lab's open-positions page for details and how to apply.",
+      "documents": [],
+      "keywords": "foundation models, multimodal learning, vision-language models, agentic systems, generalisation",
+      "source": "ELLIS jobs board",
+      "matchScore": 2,
+      "why": "Foundation-model and agentic-systems postdoc in a new ELLIS lab. It leans multimodal/vision rather than data management. Short deadline."
     }
   ]
 }
