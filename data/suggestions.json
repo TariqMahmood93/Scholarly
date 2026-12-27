@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:33:41+01:00",
+  "updatedAt": "2026-12-27T09:33:26+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -1180,35 +1180,6 @@
       "why": "12-month postdoc on by-design correct agent-based AI; relevant to LLM-agent reliability but leans towards formal methods."
     },
     {
-      "id": "mur-incarichidiricerca-320622",
-      "foundOn": "2026-11-23",
-      "title": "AI solutions for managing and querying occupational health and safety documentation (RAG, LLMs, knowledge graphs)",
-      "type": "Researcher / Research Scientist",
-      "institution": "Sapienza Università di Roma",
-      "group": "",
-      "pi": "",
-      "country": "Italy",
-      "city": "Rome",
-      "callUrl": "https://bandi.mur.gov.it/incarichidiricerca.php/public/fellowship/id_fellow/320622",
-      "reference": "",
-      "deadline": "2026-12-19",
-      "deadlineTime": "23:59",
-      "deadlineTz": "Europe/Rome",
-      "startDate": "",
-      "duration": "",
-      "salary": "",
-      "method": "portal",
-      "applyEmail": "",
-      "applyUrl": "https://trasparenza.uniroma1.it/download/2797115.html",
-      "emailSubject": "",
-      "procedure": "See the Sapienza call document linked as applyUrl (incarico di ricerca).",
-      "documents": [],
-      "keywords": "RAG, LLM integration, document extraction, semantic indexing, knowledge graphs, chatbots",
-      "source": "Bandi MUR",
-      "matchScore": 5,
-      "why": "Hands-on LLM/RAG pipelines over document collections with knowledge graphs; documents are likely Italian, so check the language requirement."
-    },
-    {
       "id": "ethz-mtc-postdoc-nlp-swiss-media",
       "foundOn": "2026-11-24",
       "title": "Postdoctoral Researcher in Natural Language Processing (Media Technology Center)",
@@ -2354,6 +2325,35 @@
       "source": "ELLIS jobs board",
       "matchScore": 2,
       "why": "Foundation-model and agentic-systems postdoc in a new ELLIS lab. It leans multimodal/vision rather than data management. Short deadline."
+    },
+    {
+      "id": "ugent-prof-web-scale-kg-construction-202611-EA05-ZAP-004",
+      "foundOn": "2026-12-27",
+      "title": "Professor (10%) in Web Scale Knowledge Graph Construction and Publishing",
+      "type": "Lecturer / Assistant Professor",
+      "institution": "Ghent University – Department of Information Technology",
+      "group": "",
+      "pi": "",
+      "country": "Belgium",
+      "city": "Zwijnaarde (Ghent)",
+      "callUrl": "https://jobs.ugent.be/job/Zwijnaarde-Professor-in-Web-Scale-Knowledge-Graph-Construction-and-Publishing-9052/1378662157",
+      "reference": "202611/EA05/ZAP/004",
+      "deadline": "2027-01-17",
+      "deadlineTime": "23:59",
+      "deadlineTz": "Europe/Brussels",
+      "startDate": "2027-09-01",
+      "duration": "Renewable, up to 6 years",
+      "salary": "",
+      "method": "Online portal",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "10% appointment as Assistant or Associate Professor on web-scale knowledge graph construction and publishing, including LLM-supported data integration that stays correct, traceable and reproducible. Requires a doctorate and at least two years of postdoctoral experience by 1 September 2027. Apply through Ghent University's e-recruitment system; late or incomplete applications are not accepted.",
+      "documents": [],
+      "keywords": "knowledge graphs, LLM-supported data integration, data management, semantic web",
+      "source": "Ghent University jobs portal",
+      "matchScore": 2,
+      "why": "Strong topic fit (knowledge graphs plus LLM-based data integration), and the 2-year postdoc requirement is met by Sept 2027. Only a 10% appointment, so it would sit alongside another main post."
     }
   ]
 }
