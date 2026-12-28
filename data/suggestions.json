@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:33:26+01:00",
+  "updatedAt": "2026-12-28T09:33:16+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -2354,6 +2354,35 @@
       "source": "Ghent University jobs portal",
       "matchScore": 2,
       "why": "Strong topic fit (knowledge graphs plus LLM-based data integration), and the 2-year postdoc requirement is met by Sept 2027. Only a 10% appointment, so it would sit alongside another main post."
+    },
+    {
+      "id": "eux-490421",
+      "foundOn": "2026-12-28",
+      "title": "Postdoctoral researcher – PRIN 2026 project LADI (Logical Analysis of Data-Driven Inference in AI Systems)",
+      "type": "Postdoc",
+      "institution": "Università degli Studi di Siena",
+      "group": "",
+      "pi": "",
+      "country": "Italy",
+      "city": "Siena",
+      "callUrl": "https://euraxess.ec.europa.eu/jobs/490421",
+      "reference": "",
+      "deadline": "2027-01-13",
+      "deadlineTime": "14:00",
+      "deadlineTz": "Europe/Brussels",
+      "startDate": "",
+      "duration": "",
+      "salary": "",
+      "method": "",
+      "applyEmail": "",
+      "applyUrl": "",
+      "emailSubject": "",
+      "procedure": "Theoretical postdoc in the PRIN 2026 Hybrid project LADI: algebraic semantics for data-driven inference where information is aggregated and weighted, focusing on computational problems in databases annotated over semirings (query equivalence and containment for query optimisation), using many-valued logic, algebra and complexity theory. See the EURAXESS posting for how to apply.",
+      "documents": [],
+      "keywords": "databases, semiring provenance, query containment, many-valued logic, logic-based data management",
+      "source": "EURAXESS (collector)",
+      "matchScore": 2,
+      "why": "Logic-based data management in Italy, matching the database and logic side of the profile; very theoretical (maths field) with no ML or LLM component."
     }
   ]
 }
