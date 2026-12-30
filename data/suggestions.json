@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:33:53+01:00",
+  "updatedAt": "2026-12-30T09:33:50+01:00",
   "suggestions": [
     {
       "id": "tud-scads-postdoc-llm-nlp-kg-graphml-2026",
@@ -2320,6 +2320,35 @@
       "source": "FIZ Karlsruhe job page (found via jobvector / web search)",
       "matchScore": 2,
       "why": "Knowledge graphs plus LLMs in an English-friendly German research institute; applied to cultural heritage rather than data quality."
+    },
+    {
+      "id": "tue-varbi-1000189",
+      "foundOn": "2026-12-30",
+      "title": "PostDoc in Agentic AI and Clinical Data Infrastructures",
+      "type": "Postdoc",
+      "institution": "Eindhoven University of Technology (TU/e) – Department of Biomedical Engineering",
+      "group": "OHS-IMPACT project (TU/e, Catharina Hospital, Netherlands Heart Registration)",
+      "pi": "",
+      "country": "Netherlands",
+      "city": "Eindhoven",
+      "callUrl": "https://tue.varbi.com/en/what:job/jobID:1000189/type:job/where:51/apply:1",
+      "reference": "",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "deadlineTz": "",
+      "startDate": "",
+      "duration": "2 years, 1.0 FTE",
+      "salary": "",
+      "method": "Online portal",
+      "applyEmail": "",
+      "applyUrl": "https://tue.varbi.com/en/what:job/jobID:1000189/type:job/where:51/apply:1",
+      "emailSubject": "",
+      "procedure": "Postdoc in the OHS-IMPACT project extending the national DCVA Health Data Hub, with much of the work inside the Netherlands Heart Registration ecosystem. Asks for experience with large language models and agentic AI and with building data pipelines for healthcare data. Apply via the TU/e Varbi portal.",
+      "documents": [],
+      "keywords": "agentic AI, LLMs, data pipelines, clinical data infrastructure, health data hub",
+      "source": "TU/e Varbi (via WebSearch)",
+      "matchScore": 3,
+      "why": "Combines LLM/agentic AI with data-infrastructure and data-pipeline work; clinical data domain but no wet lab. Deadline is very close."
     }
   ]
 }
